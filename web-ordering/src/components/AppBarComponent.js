@@ -93,7 +93,12 @@ export const TopAppBar = (props) => {
                             aria-label="open drawer"
                         >
                             <MenuIcon />
+                            
+                              
                         </IconButton>
+                        <div style={{ color: 'white', fontSize: '22px', fontWeight: 'bold', marginLeft: '10px' }}>
+                         HIT Canteen
+                          </div>
 
                         <div className={classes.search}>
                             <div className={classes.searchIcon}>
@@ -257,4 +262,24 @@ const theme = createMuiTheme({
         },
     },
 });
+return (
+    <div style={{ position: 'relative' }}>
+      {renderAppBar}
+      <div style={{
+        position: 'fixed',
+        bottom: '10px',
+        right: '10px',
+        color: 'white',
+        backgroundColor: 'rgba(0,0,0,0.5)',
+        padding: '8px 12px',
+        borderRadius: '8px',
+        fontSize: '13px',
+        zIndex: 9999
+      }}>
+        <strong>HIT Canteen</strong><br/>
+        Made by Aritra Bhattacharya,Debasish Metia <br/>
+        CSE 4th Year • Haldia Institute of Technology
+      </div>
+    </div>
+  );
 export default (connect(mapStateToProps, mapDispatchToProps)(TopAppBar));
